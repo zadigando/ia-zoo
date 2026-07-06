@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe42260612345678000190550010000482131000482139" versao="4.00">
+      <ide>
+        <cUF>42</cUF>
+        <natOp>VENDA DE MERCADORIA</natOp>
+        <serie>1</serie>
+        <nNF>48213</nNF>
+        <dhEmi>2026-06-22T09:30:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+      </ide>
+      <emit>
+        <CNPJ>12345678000190</CNPJ>
+        <xNome>MALHARIA ESTRELA DO SUL LTDA</xNome>
+        <enderEmit>
+          <xLgr>RUA DAS MALHAS</xLgr>
+          <nro>1200</nro>
+          <xMun>GASPAR</xMun>
+          <UF>SC</UF>
+        </enderEmit>
+        <IE>254789631</IE>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ>
+        <xNome>ZOO COMERCIO DE MODA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>K2034-AZ-04</cProd>
+          <cEAN>7891234500017</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K2034 AZUL 04</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>14.9000</vUnCom>
+          <vProd>89.40</vProd>
+          <cEANTrib>7891234500017</cEANTrib>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>K2034-AZ-06</cProd>
+          <cEAN>7891234500024</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K2034 AZUL 06</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>14.9000</vUnCom>
+          <vProd>89.40</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>K2034-AZ-08</cProd>
+          <cEAN>7891234500031</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K2034 AZUL 08</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>14.9000</vUnCom>
+          <vProd>89.40</vProd>
+        </prod>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>K2034-VM-04</cProd>
+          <cEAN>7891234500048</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K2034 VERMELHO 04</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>14.9000</vUnCom>
+          <vProd>89.40</vProd>
+        </prod>
+      </det>
+      <det nItem="5">
+        <prod>
+          <cProd>K2034-VM-06</cProd>
+          <cEAN>7891234500055</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K2034 VERMELHO 06</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>14.9000</vUnCom>
+          <vProd>89.40</vProd>
+        </prod>
+      </det>
+      <det nItem="6">
+        <prod>
+          <cProd>K2034-VM-08</cProd>
+          <cEAN>7891234500062</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K2034 VERMELHO 08</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>14.9000</vUnCom>
+          <vProd>89.40</vProd>
+        </prod>
+      </det>
+      <det nItem="7">
+        <prod>
+          <cProd>K2040</cProd>
+          <cEAN>7891234500079</cEAN>
+          <xProd>CAMISETA INF ML MENINA LISA REF K2040 ROSA</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>24.0000</qCom>
+          <vUnCom>16.5000</vUnCom>
+          <vProd>396.00</vProd>
+        </prod>
+      </det>
+      <det nItem="8">
+        <prod>
+          <cProd>K2101</cProd>
+          <cEAN>7891234500086</cEAN>
+          <xProd>MOLETOM INF CAPUZ MENINO REF K2101 CINZA MESCLA 08</xProd>
+          <NCM>61103000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>18.0000</qCom>
+          <vUnCom>42.0000</vUnCom>
+          <vProd>756.00</vProd>
+        </prod>
+      </det>
+      <det nItem="9">
+        <prod>
+          <cProd>K2102</cProd>
+          <cEAN>7891234500093</cEAN>
+          <xProd>CALCA MOLETOM INF JOGGER REF K2102 PRETO 10</xProd>
+          <NCM>61034200</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>18.0000</qCom>
+          <vUnCom>38.0000</vUnCom>
+          <vProd>684.00</vProd>
+        </prod>
+      </det>
+      <det nItem="10">
+        <prod>
+          <cProd>K2110</cProd>
+          <cEAN>7891234500109</cEAN>
+          <xProd>CONJUNTO INF MOLETOM MENINA REF K2110 LILAS 06</xProd>
+          <NCM>61044300</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>12.0000</qCom>
+          <vUnCom>55.0000</vUnCom>
+          <vProd>660.00</vProd>
+        </prod>
+      </det>
+      <det nItem="11">
+        <prod>
+          <cProd>K2050</cProd>
+          <cEAN>7891234500116</cEAN>
+          <xProd>REGATA INF MENINO BAS REF K2050 BRANCO 12</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>20.0000</qCom>
+          <vUnCom>9.9000</vUnCom>
+          <vProd>198.00</vProd>
+        </prod>
+      </det>
+      <det nItem="12">
+        <prod>
+          <cProd>K2120</cProd>
+          <cEAN>7891234500123</cEAN>
+          <xProd>PIJAMA INF ML MENINO EST REF K2120 AZUL MARINHO 08</xProd>
+          <NCM>61072100</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>15.0000</qCom>
+          <vUnCom>28.0000</vUnCom>
+          <vProd>420.00</vProd>
+        </prod>
+      </det>
+      <det nItem="13">
+        <prod>
+          <cProd>K2130</cProd>
+          <cEAN>7891234500130</cEAN>
+          <xProd>BERMUDA INF MOLETOM MENINO REF K2130 CINZA 10</xProd>
+          <NCM>61034200</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>22.0000</qCom>
+          <vUnCom>19.5000</vUnCom>
+          <vProd>429.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>4079.40</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

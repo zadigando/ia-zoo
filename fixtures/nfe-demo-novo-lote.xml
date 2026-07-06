@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe42260612345678000190550010000482201000482209" versao="4.00">
+      <ide>
+        <cUF>42</cUF>
+        <natOp>VENDA DE MERCADORIA</natOp>
+        <serie>1</serie>
+        <nNF>48220</nNF>
+        <dhEmi>2026-07-02T10:00:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+      </ide>
+      <emit>
+        <CNPJ>12345678000190</CNPJ>
+        <xNome>MALHARIA ESTRELA DO SUL LTDA</xNome>
+        <enderEmit>
+          <xLgr>RUA DAS MALHAS</xLgr>
+          <nro>1200</nro>
+          <xMun>GASPAR</xMun>
+          <UF>SC</UF>
+        </enderEmit>
+        <IE>254789631</IE>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ>
+        <xNome>ZOO COMERCIO DE MODA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>K3050-AZ-06</cProd>
+          <cEAN>7891234500208</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K3050 AZUL 06</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>8.0000</qCom>
+          <vUnCom>15.5000</vUnCom>
+          <vProd>124.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>K3050-AZ-08</cProd>
+          <cEAN>7891234500215</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K3050 AZUL 08</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>8.0000</qCom>
+          <vUnCom>15.5000</vUnCom>
+          <vProd>124.00</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>K3050-VD-06</cProd>
+          <cEAN>7891234500222</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K3050 VERDE 06</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>8.0000</qCom>
+          <vUnCom>15.5000</vUnCom>
+          <vProd>124.00</vProd>
+        </prod>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>K3050-VD-08</cProd>
+          <cEAN>7891234500239</cEAN>
+          <xProd>CAMISETA INF MC MENINO EST REF K3050 VERDE 08</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>8.0000</qCom>
+          <vUnCom>15.5000</vUnCom>
+          <vProd>124.00</vProd>
+        </prod>
+      </det>
+      <det nItem="5">
+        <prod>
+          <cProd>K3060</cProd>
+          <cEAN>7891234500246</cEAN>
+          <xProd>VESTIDO INF MENINA EST REF K3060 AMARELO 08</xProd>
+          <NCM>61044200</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>12.0000</qCom>
+          <vUnCom>32.0000</vUnCom>
+          <vProd>384.00</vProd>
+        </prod>
+      </det>
+      <det nItem="6">
+        <prod>
+          <cProd>K3070</cProd>
+          <cEAN>7891234500253</cEAN>
+          <xProd>JAQUETA INF MENINO REF K3070 VERDE MILITAR 10</xProd>
+          <NCM>61013000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>68.0000</vUnCom>
+          <vProd>680.00</vProd>
+        </prod>
+      </det>
+      <det nItem="7">
+        <prod>
+          <cProd>K3080-ERR</cProd>
+          <cEAN>7891234500260</cEAN>
+          <xProd>SHORT INF MOLETOM MENINO REF K3080-ERR CINZA 08</xProd>
+          <NCM>61034200</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>15.0000</qCom>
+          <vUnCom>13.0000</vUnCom>
+          <vProd>195.00</vProd>
+        </prod>
+      </det>
+      <det nItem="8">
+        <prod>
+          <cProd>K3090</cProd>
+          <cEAN>SEM GTIN</cEAN>
+          <xProd>BONE INF REF K3090</xProd>
+          <NCM>65050022</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>20.0000</qCom>
+          <vUnCom>11.0000</vUnCom>
+          <vProd>220.00</vProd>
+        </prod>
+      </det>
+      <det nItem="9">
+        <prod>
+          <cProd>K2050</cProd>
+          <cEAN>7891234500116</cEAN>
+          <xProd>REGATA INF MENINO BAS REF K2050 BRANCO 12</xProd>
+          <NCM>61091000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>9.9000</vUnCom>
+          <vProd>99.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>2074.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

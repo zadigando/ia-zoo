@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe43260645678912000133550010000091551000091553" versao="4.00">
+      <ide>
+        <cUF>43</cUF>
+        <natOp>VENDA DE MERCADORIA</natOp>
+        <serie>1</serie>
+        <nNF>9155</nNF>
+        <dhEmi>2026-06-29T14:45:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+      </ide>
+      <emit>
+        <CNPJ>45678912000133</CNPJ>
+        <xNome>CALCADOS HORIZONTE EIRELI</xNome>
+        <enderEmit>
+          <xLgr>RUA DOS SAPATEIROS</xLgr>
+          <nro>88</nro>
+          <xMun>NOVO HAMBURGO</xMun>
+          <UF>RS</UF>
+        </enderEmit>
+        <IE>0968574123</IE>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ>
+        <xNome>ZOO COMERCIO DE MODA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>TEN-490</cProd>
+          <cEAN>7899876500011</cEAN>
+          <xProd>TENIS CASUAL MASC REF TEN-490 PRETO 41</xProd>
+          <NCM>64041900</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>PAR</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>65.0000</vUnCom>
+          <vProd>650.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>TEN-495</cProd>
+          <cEAN>7899876500028</cEAN>
+          <xProd>TENIS ESPORTIVO FEM REF TEN-495 ROSA 37</xProd>
+          <NCM>64041100</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>PAR</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>72.0000</vUnCom>
+          <vProd>720.00</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>SAN-210</cProd>
+          <cEAN>7899876500035</cEAN>
+          <xProd>SANDALIA FEM REF SAN-210 BEGE 36</xProd>
+          <NCM>64042000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>PAR</uCom>
+          <qCom>12.0000</qCom>
+          <vUnCom>35.0000</vUnCom>
+          <vProd>420.00</vProd>
+        </prod>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>CHI-100</cProd>
+          <cEAN>7899876500042</cEAN>
+          <xProd>CHINELO UNISSEX REF CHI-100 AZUL 40</xProd>
+          <NCM>64022000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>PAR</uCom>
+          <qCom>30.0000</qCom>
+          <vUnCom>12.0000</vUnCom>
+          <vProd>360.00</vProd>
+        </prod>
+      </det>
+      <det nItem="5">
+        <prod>
+          <cProd>TEN-501-ERR</cProd>
+          <cEAN>7899876500059</cEAN>
+          <xProd>TENIS INFANTIL MENINO REF TEN-501-ERR VERDE 30</xProd>
+          <NCM>64041900</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>PAR</uCom>
+          <qCom>8.0000</qCom>
+          <vUnCom>48.0000</vUnCom>
+          <vProd>384.00</vProd>
+        </prod>
+      </det>
+      <det nItem="6">
+        <prod>
+          <cProd>BON-77</cProd>
+          <cEAN>SEM GTIN</cEAN>
+          <xProd>BONE AJUSTAVEL REF BON-77</xProd>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>25.0000</qCom>
+          <vUnCom>15.0000</vUnCom>
+          <vProd>375.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>2909.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

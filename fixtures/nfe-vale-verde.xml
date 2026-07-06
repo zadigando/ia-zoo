@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe35260698765432000110550010000773101000773108" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <natOp>VENDA DE MERCADORIA</natOp>
+        <serie>1</serie>
+        <nNF>77310</nNF>
+        <dhEmi>2026-07-02T08:10:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+      </ide>
+      <emit>
+        <CNPJ>98765432000110</CNPJ>
+        <xNome>CONFECCOES VALE VERDE S.A.</xNome>
+        <enderEmit>
+          <xLgr>AV INDUSTRIAL</xLgr>
+          <nro>4520</nro>
+          <xMun>AMERICANA</xMun>
+          <UF>SP</UF>
+        </enderEmit>
+        <IE>335897441120</IE>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ>
+        <xNome>ZOO COMERCIO DE MODA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>VV-3301</cProd>
+          <cEAN>7893456500016</cEAN>
+          <xProd>CAMISA SOCIAL MASC ML REF VV-3301 BRANCO M</xProd>
+          <NCM>62052000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>12.0000</qCom>
+          <vUnCom>45.0000</vUnCom>
+          <vProd>540.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>VV-3410</cProd>
+          <cEAN>7893456500023</cEAN>
+          <xProd>VESTIDO FEM VISCOSE EST REF VV-3410 VINHO G</xProd>
+          <NCM>62044400</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>58.0000</vUnCom>
+          <vProd>580.00</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>VV-3502</cProd>
+          <cEAN>SEM GTIN</cEAN>
+          <xProd>BLUSA FEM ALCA REF VV-3502</xProd>
+          <NCM>61061000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>15.0000</qCom>
+          <vUnCom>22.0000</vUnCom>
+          <vProd>330.00</vProd>
+        </prod>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>VV-3600</cProd>
+          <cEAN>7893456500047</cEAN>
+          <xProd>CALCA JEANS MASC SLIM REF VV-3600 AZUL 42</xProd>
+          <NCM>62034200</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>14.0000</qCom>
+          <vUnCom>62.0000</vUnCom>
+          <vProd>868.00</vProd>
+        </prod>
+      </det>
+      <det nItem="5">
+        <prod>
+          <cProd>VV-3301-G</cProd>
+          <cEAN>7893456500016</cEAN>
+          <xProd>CAMISA SOCIAL MASC ML REF VV-3301 BRANCO G</xProd>
+          <NCM>62052000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>8.0000</qCom>
+          <vUnCom>45.0000</vUnCom>
+          <vProd>360.00</vProd>
+        </prod>
+      </det>
+      <det nItem="6">
+        <prod>
+          <cProd>UZ-9012</cProd>
+          <cEAN>7893456500061</cEAN>
+          <xProd>BLUSAO MOLETOM UNISSEX REF UZ-9012 PRETO GG</xProd>
+          <NCM>61103000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>49.0000</vUnCom>
+          <vProd>490.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>3168.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>
